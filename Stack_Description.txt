@@ -1,0 +1,25 @@
+STACK DATA STRUCTURE AND ITS REAL-LIFE APPLICATIONS
+
+1. Description of a Stack
+
+A stack is a linear data structure in which insertion and deletion of elements take place at one end called the TOP. It follows the LIFO (Last In, First Out) principle, meaning the last element inserted is the first one removed.
+
+2. Basic Stack Operations
+
+1. PUSH: Adds an element to the top of the stack.
+2. POP: Removes the top element from the stack.
+3. PEEK: Returns or views the top element without removing it.
+4. isEmpty: Checks whether the stack contains any elements.
+5. isFull: Checks whether the stack is full in a fixed-size stack implementation.
+
+3. Real-Life Applications of Stacks
+
+1. Stack of plates: The last plate placed on top is the first one removed.
+2. Browser history: The Back operation allows users to return to previously visited pages.
+3. Undo operation: Text editors use stacks to reverse the most recent actions.
+4. Function calls: Programming languages use a call stack to manage function execution.
+5. Expression evaluation: Stacks are used in evaluating mathematical expressions and converting expressions from one form to another.
+
+Conclusion
+
+Stacks are important data structures used in computer science and everyday applications. Their LIFO principle makes them useful whenever the most recently added item needs to be accessed or removed first.

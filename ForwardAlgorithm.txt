@@ -1,0 +1,25 @@
+START
+INPUT n
+
+IF n < 0 THEN
+  DISPLAY "Fatorial is not defined"
+ELSE
+  CREATE an empty stack
+
+  FOR i = 1 TO n
+   PUSH i onto the stack 
+  END FOR
+
+  DISPLAY stack
+  SET factorial = 1
+
+  WHILE stack is not empty
+   POP an element
+   DISPLAY the element
+   factorial = factorial * element
+  END WHILE
+
+  DISPLAY factorial
+END IF
+
+STOP
